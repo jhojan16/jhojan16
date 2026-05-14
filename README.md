@@ -1,6 +1,6 @@
 # 👋 Hola, soy Jhojan Espinosa
 
-## Full Stack Developer | Python Automation | Backend & RPA
+## Backend Developer
 
 Ingeniero Informático en formación con experiencia en desarrollo de aplicaciones web, automatización de procesos (RPA) y construcción de soluciones backend escalables.
 
