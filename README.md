@@ -1,8 +1,8 @@
 # 👋 Hola, soy Jhojan Espinosa
 
-## Backend Developer
+## Fullstack Developer
 
-Ingeniero Informático en formación con experiencia en desarrollo de aplicaciones web, automatización de procesos (RPA) y construcción de soluciones backend escalables.
+Ingeniero Informático con experiencia en desarrollo de aplicaciones web, automatización de procesos y construcción de soluciones backend escalables.
 
 Especializado en:
 
@@ -62,12 +62,7 @@ Me enfoco en crear soluciones escalables, optimizar procesos operativos y desarr
 * Google Cloud Computing Foundations: Networking
 * Prepare Data for ML APIs on Google Cloud
 * Curso Profesional de React — Código Facilito
-
----
-
-# 📊 GitHub Stats
-
-![GitHub Streak](https://streak-stats.demolab.com?user=TU_USUARIO\&theme=tokyonight)
+* Claude Code in Action
 
 ---
 
